@@ -1,0 +1,11 @@
+[package]
+name = "asteroids_rust"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust arcade clone of Atari Asteroids (1979) with PS5, Xbox, and Generic controller support"
+
+[dependencies]
+macroquad = "0.4.16"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc = { version = "0.2", package = "objc-rs" }
